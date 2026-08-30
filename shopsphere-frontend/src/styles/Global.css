@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#F8FAFC;
+    color:#0F172A;
+}
+
+a{
+    text-decoration:none;
+}
+
+button{
+    transition:.3s;
+}
+
+img{
+    max-width:100%;
+}
+
+.section-title{
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:30px;
+}
+
+.container-custom{
+    width:95%;
+    max-width:1400px;
+    margin:auto;
+}
+
+.shadow-card{
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.rounded-xl{
+    border-radius:15px;
+}
